@@ -40,11 +40,14 @@
           friendly-snippets
           lazydev-nvim
           diffview-plus-nvim
+          vimtex
 
           vim-tmux-navigator
           which-key-nvim
 
-          nightfox-nvim
+          (nightfox-nvim.overrideAttrs (old: {
+            nvimSkipModules = (old.nvimSkipModules or []) ++ ["nightfox.lib.vim.init"];
+          }))
           nui-nvim
           noice-nvim
           dropbar-nvim

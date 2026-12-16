@@ -13,7 +13,11 @@ return {
             require("mini.trailspace").setup()
             require("mini.git").setup()
 
-            require("mini.keymap").map_multistep("i", "<S-Tab>", { "pmenu_next", "jump_after_tsnode" })
+            require("mini.keymap").map_multistep(
+                "i",
+                "<S-Tab>",
+                { "pmenu_next", "jump_after_tsnode" }
+            )
 
             require("mini.comment").setup({
                 options = {
@@ -38,7 +42,7 @@ return {
             })
 
             require("mini.bracketed").setup({
-                file = { suffix = 'e', options = {} }
+                file = { suffix = "e", options = {} },
             })
             require("mini.ai").setup({
                 custom_textobjects = {

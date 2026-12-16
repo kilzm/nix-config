@@ -37,7 +37,10 @@ return {
             {
                 "]f",
                 function()
-                    require("nvim-treesitter-textobjects.move").goto_next_start("@function.outer", "textobjects")
+                    require("nvim-treesitter-textobjects.move").goto_next_start(
+                        "@function.outer",
+                        "textobjects"
+                    )
                 end,
                 mode = { "n", "x", "o" },
                 desc = "Next function start",
@@ -45,7 +48,10 @@ return {
             {
                 "[f",
                 function()
-                    require("nvim-treesitter-textobjects.move").goto_previous_start("@function.outer", "textobjects")
+                    require("nvim-treesitter-textobjects.move").goto_previous_start(
+                        "@function.outer",
+                        "textobjects"
+                    )
                 end,
                 mode = { "n", "x", "o" },
                 desc = "Previous function start",
@@ -53,7 +59,10 @@ return {
             {
                 "]F",
                 function()
-                    require("nvim-treesitter-textobjects.move").goto_next_end("@function.outer", "textobjects")
+                    require("nvim-treesitter-textobjects.move").goto_next_end(
+                        "@function.outer",
+                        "textobjects"
+                    )
                 end,
                 mode = { "n", "x", "o" },
                 desc = "Next function end",
@@ -61,11 +70,14 @@ return {
             {
                 "[F",
                 function()
-                    require("nvim-treesitter-textobjects.move").goto_previous_end("@function.outer", "textobjects")
+                    require("nvim-treesitter-textobjects.move").goto_previous_end(
+                        "@function.outer",
+                        "textobjects"
+                    )
                 end,
                 mode = { "n", "x", "o" },
                 desc = "Previous function end",
             },
-        }
-    }
+        },
+    },
 }

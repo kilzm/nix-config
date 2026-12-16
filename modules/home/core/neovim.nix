@@ -10,8 +10,8 @@
       package = self'.packages.neovim;
     };
 
-    xdg.dataFile."applications/nvim.desktop".source = pkgs.runCommandLocal "nvim.desktop" {} ''
-      sed 's|^Icon=.*|Icon=nvim|' ${config.programs.neovim.finalPackage}/share/applications/nvim.desktop > $out
+    xdg.dataFile."applications/org.neovim.nvim.desktop".source = pkgs.runCommandLocal "org.neovim.nvim.desktop" {} ''
+      sed 's|^Icon=.*|Icon=nvim|' ${config.programs.neovim.finalPackage}/share/applications/org.neovim.nvim.desktop > $out
     '';
   };
 }
