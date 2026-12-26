@@ -5,7 +5,8 @@
       papers
       nautilus
       showtime
-      mission-center
+      # mission-center
+      resources
       paper-clip
       impression
       diebahn
