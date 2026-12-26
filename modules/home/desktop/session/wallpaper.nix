@@ -6,7 +6,15 @@
     ...
   }: {
     home.packages = with pkgs; [
-      waypaper
+      (waypaper.overrideAttrs (_: {
+        version = "2.9";
+        src = fetchFromGitHub {
+          owner = "anufrievroman";
+          repo = "waypaper";
+          tag = "2.9";
+          hash = "sha256-WrtbA1V+JBimr+VR0rOf/FFT6tzUXCvV8Ut8O1M2ElQ=";
+        };
+      }))
       awww
     ];
 
@@ -23,7 +31,9 @@
     };
 
     wayland.windowManager.hyprland.extraLuaFiles."conf.awww" = {
-      content = ''
+      content =
+      # lua
+      ''
         hl.on("hyprland.start", function()
           hl.exec_cmd("awww-daemon")
         end)
