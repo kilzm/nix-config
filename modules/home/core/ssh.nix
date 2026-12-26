@@ -18,6 +18,20 @@
           ProxyJump = "tunnel";
         };
 
+        jamie = {
+          HostName = "jamie.dos.cit.tum.de";
+          User = "markl";
+          ForwardAgent = true;
+          ProxyJump = "tunnel";
+        };
+
+        steve = {
+          HostName = "steve.dos.cit.tum.de";
+          User = "markl";
+          ForwardAgent = true;
+          ProxyJump = "tunnel";
+        };
+
         "*" = {
           AddKeysToAgent = true;
           Compression = false;
