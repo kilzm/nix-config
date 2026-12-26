@@ -12,8 +12,8 @@ let
       src = fetchFromGitHub {
         owner = "Mibea";
         repo = "Hatter";
-        rev = "877aa2ade75ce799f21a0a2dc014b4307e26f7a9";
-        hash = "sha256-7XPUI/ZfR6Kgg83kJWIPIqKlqTDkf3USzfABiD6RPoo=";
+        rev = "V4.4";
+        hash = "sha256-ogMjUuyHVX5Ql788wva5Otg0boeywk8ZIvo11ab8zv8=";
       };
 
       nativeBuildInputs = [gtk4];
@@ -24,11 +24,7 @@ let
         runHook preInstall
 
         mkdir -p $out/share/icons
-        for theme in Hatter Hatter-Blue Hatter-Green Hatter-Orange Hatter-Pink \
-                     Hatter-Purple Hatter-Red Hatter-Slate Hatter-Teal \
-                     Hatter-Yellow Hatter-Yaru; do
-          cp -r "$theme" "$out/share/icons/$theme"
-        done
+        cp -r "Hatter" "$out/share/icons/Hatter"
 
         ln -s ausweisapp.svg "$out/share/icons/Hatter/scalable/apps/AusweisApp.svg"
         ln -s ImHex.svg "$out/share/icons/Hatter/scalable/apps/imhex.svg"
