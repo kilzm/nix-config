@@ -32,12 +32,12 @@
 
     wayland.windowManager.hyprland.extraLuaFiles."conf.awww" = {
       content =
-      # lua
-      ''
-        hl.on("hyprland.start", function()
-          hl.exec_cmd("awww-daemon")
-        end)
-      '';
+        # lua
+        ''
+          hl.on("hyprland.start", function()
+            hl.exec_cmd("awww-daemon")
+          end)
+        '';
     };
   };
 }

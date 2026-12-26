@@ -39,10 +39,26 @@ hl.bind(mod .. " + SHIFT + L", hl.dsp.window.move({ direction = "r" }))
 hl.bind(mod .. " + SHIFT + K", hl.dsp.window.move({ direction = "u" }))
 hl.bind(mod .. " + SHIFT + J", hl.dsp.window.move({ direction = "d" }))
 
-hl.bind(mod .. " + CTRL + H", hl.dsp.window.resize({ x = -80, y = 0, relative = true }), { repeating = true })
-hl.bind(mod .. " + CTRL + L", hl.dsp.window.resize({ x = 80, y = 0, relative = true }), { repeating = true })
-hl.bind(mod .. " + CTRL + K", hl.dsp.window.resize({ x = 0, y = -80, relative = true }), { repeating = true })
-hl.bind(mod .. " + CTRL + J", hl.dsp.window.resize({ x = 0, y = 80, relative = true }), { repeating = true })
+hl.bind(
+    mod .. " + CTRL + H",
+    hl.dsp.window.resize({ x = -80, y = 0, relative = true }),
+    { repeating = true }
+)
+hl.bind(
+    mod .. " + CTRL + L",
+    hl.dsp.window.resize({ x = 80, y = 0, relative = true }),
+    { repeating = true }
+)
+hl.bind(
+    mod .. " + CTRL + K",
+    hl.dsp.window.resize({ x = 0, y = -80, relative = true }),
+    { repeating = true }
+)
+hl.bind(
+    mod .. " + CTRL + J",
+    hl.dsp.window.resize({ x = 0, y = 80, relative = true }),
+    { repeating = true }
+)
 
 for i = 1, 9 do
     local ws = tostring(i)
