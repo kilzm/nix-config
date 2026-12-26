@@ -10,13 +10,13 @@
       "locked": {
         "lastModified": 1795868853,
         "narHash": "sha256-sVg2rxgmNquAQ51JHCvGYp9GFOvcuarLWmabT4cF6Gw=",
-        "owner": "aylur",
+        "owner": "Aylur",
         "repo": "astal",
         "rev": "c1d07137bddac97ddbbfd05a3f7aadd61436c5bc",
         "type": "github"
       },
       "original": {
-        "owner": "aylur",
+        "owner": "Aylur",
         "repo": "astal",
         "type": "github"
       }
@@ -191,10 +191,10 @@
         "valafmt": "valafmt"
       },
       "locked": {
-        "lastModified": 1796322612,
-        "narHash": "sha256-PyhunuHjhupmqPLfo+XEsxyEXST75/vcO1iMRDARKVQ=",
+        "lastModified": 1798323674,
+        "narHash": "sha256-y5eG70BSeHsJF/9QrSCuXzAqEy5D00v4i+ItKdWQ/gY=",
         "ref": "refs/heads/master",
-        "rev": "c720578b648960ef0b0a9b6634e245e1437e639e",
+        "rev": "f60c7e69570b974bff9ac3156cd8507c837bd7b8",
         "revCount": 1,
         "type": "git",
         "url": "ssh://git@github.com/kilzm/fluctus"
