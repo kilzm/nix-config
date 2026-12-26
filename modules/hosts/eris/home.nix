@@ -8,33 +8,37 @@
       ];
 
       wayland.windowManager.hyprland.extraLuaFiles."conf.eris" = {
-        content =
+        content = let
+          xiaomi = "\"desc:Xiaomi Corporation Mi Monitor 3342300003039\"";
+          dell = "\"desc:Dell Inc. DELL U2415 7MT0169R0CLS\"";
+        in
           # lua
           ''
             hl.monitor({
-                output = "desc:Dell Inc. DELL U2415 7MT0169R0CLS",
+                output = ${dell},
                 mode = "1920x1200@59.95",
                 position = "0x0",
                 scale = 1,
             })
             hl.monitor({
-                output = "desc:Xiaomi Corporation Mi Monitor 3342300003039",
+                output = ${xiaomi},
                 mode = "2560x1440@165.00",
                 position = "1920x0",
                 scale = 1,
-                vrr = 1,
             })
 
             for i = 1, 10 do
                 local monitor =
-                    i % 2 == 1 and "desc:Xiaomi Corporation Mi Monitor 3342300003039"
-                    or "desc:Dell Inc. DELL U2415 7MT0169R0CLS"
+                    i % 2 == 1 and ${xiaomi}
+                    or ${dell}
                 hl.workspace_rule({
                     workspace = tostring(i),
                     monitor = monitor,
                     default = i <= 2,
                 })
             end
+
+            hl.window_rule({ match = { class = "^steam_app.*" }, monitor = ${xiaomi} })
           '';
       };
 
