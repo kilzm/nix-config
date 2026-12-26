@@ -9,5 +9,10 @@
       hyprlock
       hyprsunset
     ];
+
+    services.gnome-keyring = {
+      enable = true;
+      components = ["secrets"];
+    };
   };
 }
