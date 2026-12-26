@@ -54,7 +54,14 @@
 
     programs.nixcord = {
       enable = true;
-      discord.equicord.enable = true;
+      # discord.equicord.enable = true;
+      browser.client = "equicord";
+      discord = {
+        electron = {
+          enable = true;
+          clientMod = "equicord";
+        };
+      };
 
       config = {
         frameless = true;
