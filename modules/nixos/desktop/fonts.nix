@@ -47,7 +47,7 @@
         jetbrains-mono
         iosevka
         ubuntu
-        monaspace
+        monaspice
       ]);
 
     environment.sessionVariables = {
