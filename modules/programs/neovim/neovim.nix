@@ -45,9 +45,7 @@
           vim-tmux-navigator
           which-key-nvim
 
-          (nightfox-nvim.overrideAttrs (old: {
-            nvimSkipModules = (old.nvimSkipModules or []) ++ ["nightfox.lib.vim.init"];
-          }))
+          nightfox-nvim
           nui-nvim
           noice-nvim
           dropbar-nvim
