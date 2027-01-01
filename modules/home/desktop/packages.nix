@@ -15,7 +15,6 @@
 
         qbittorrent-enhanced
         (proton-vpn.overrideAttrs (old: {
-          pname = "proton-vpn-gtk-app";
           patches =
             (old.patches or [])
             ++ [
